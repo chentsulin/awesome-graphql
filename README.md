@@ -353,6 +353,7 @@
 - [GraphQL JPA Query](https://github.com/introproventures/graphql-jpa-query) - Generates GraphQL query APIs from JPA entity models.
 - [graphql-java-extended-validation](https://github.com/graphql-java/graphql-java-extended-validation) - Provides extended validation of fields and field arguments for graphql-java.
 - [dgs-extended-formatters](https://github.com/setchy/dgs-extended-formatters) - An experimental set of DGS Directives for common formatting use-cases.
+- [RESTHeart](https://github.com/SoftInstigate/restheart) - Java framework for backends that serves GraphQL APIs on MongoDB declared without code, with fields mapped to queries and aggregations, and runs your own services as plugins.
 
 #### Custom Scalars
 
