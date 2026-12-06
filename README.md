@@ -222,6 +222,7 @@
 - [GraphQL Constraint Directive](https://github.com/confuser/graphql-constraint-directive) - Allows `@constraint` directives to validate input data, inspired by the Constraints Directives RFC and OpenAPI.
 - [Validator.js Wrapper Directive](https://github.com/ktutnik/graphql-directive/tree/master/packages/validator) - Wraps Validator.js functionality in validation directives.
 - [graphql-sunset](https://github.com/sophiabits/graphql-sunset) - Quickly and easily add support for the `Sunset` header to your GraphQL server, to better communicate upcoming breaking changes.
+- [eslint-plugin-apollo-errors](https://github.com/stavares843/eslint-plugin-apollo-errors) - ESLint rules that flag Apollo Client calls with `errorPolicy: 'all'` whose GraphQL errors the code never reads.
 
 <a name="js-example" />
 
