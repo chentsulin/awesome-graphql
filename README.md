@@ -644,6 +644,7 @@
 ### Tools - API Clients & Workbenches
 
 - [Altair GraphQL Client](https://github.com/altair-graphql/altair) - A beautiful feature-rich GraphQL Client for all platforms.
+- [Open Targets Drug Target Discovery MCP](https://github.com/theluckystrike/opentargets-drug-target-discovery-mcp) - MCP client wrapper for the Open Targets Platform GraphQL API covering disease associations, target tractability, and drug mechanisms.
 - [Insomnia](https://insomnia.rest/) - A full-featured API client with first-party GraphQL query editor.
 - [Postman](https://learning.postman.com/docs/sending-requests/supported-api-frameworks/graphql/) - An HTTP Client that supports editing GraphQL queries.
 - [Bruno](https://github.com/usebruno/bruno) - Fast, open source API client, which stores collections offline-only in a Git-friendly plain text markup language.
