@@ -713,6 +713,7 @@
 - [graphql-markdown](https://graphql-markdown.dev/) - Flexible documentation for GraphQL powered with Docusaurus.
 - [xyd](https://xyd.dev) - Generate GraphQL API docs.
 - [Cortex](https://github.com/cortex-docs/cortex) - Generates interactive API documentation and typed SDKs from GraphQL schemas.
+- [SelfDocHub](https://selfdochub.com) - Self-hosted portal that publishes GraphQL schemas (SDL or introspection) together with OpenAPI, AsyncAPI and OpenRPC specifications, with version history and a change log.
 
 ### Tools - API Integration & Transformation
 
