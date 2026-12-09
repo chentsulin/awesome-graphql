@@ -641,6 +641,7 @@
 - [Hackolade](https://studio.hackolade.com/) - Visual GraphQL schema editor that generates Schema Definition Language files and documents existing endpoints with introspection.
 - [Smart Formatter - GraphQL Query Formatter](https://smartformatter.com/tools/graphql-query-formatter) - A client-side, browser-only tool to format, beautify, and validate GraphQL queries and schemas instantly.
 - [GraphVinci](https://github.com/Comcast/graphvinci) - An interactive schema visualizer for GraphQL APIs.
+- [OLEG x402 GraphQL Security Auditor](https://x402.fored.id/) - Deterministic GraphQL schema & endpoint security audit API (`/api/graphql-security-audit`) and Streamable HTTP MCP tool for CI/CD and AI agents, plus free instant web/API checks at [fored.id/audit](https://fored.id/audit).
 
 ### Tools - API Clients & Workbenches
 
