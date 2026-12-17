@@ -657,6 +657,7 @@
 - [GalleonQL](https://galleonql.com/) - A desktop API client built specifically for GraphQL (macOS, Windows, Linux), pairing an introspected schema browser with an incremental query builder and switchable endpoint profiles.
 - [Gostman](https://github.com/kunalgoesbyken/gostman) - Open source desktop and web API client with a schema browser, query validation, file uploads and subscriptions over WebSocket or server-sent events, plus REST, gRPC and more.
 - [Voiden](https://github.com/VoidenHQ/voiden) - Offline, open-source API client with GraphQL support that keeps requests as plain-text files in Git.
+- [ApiWorkbench](https://github.com/Dhiva-Labs/ApiWorkbench) - Open source API client for Linux, Windows and Android that fetches the schema by introspection, lets you browse it and insert fields with their variables, and also covers REST, gRPC, WebSocket and MQTT.
 
 
 <a name="tool-testing" />
