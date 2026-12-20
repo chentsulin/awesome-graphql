@@ -763,6 +763,7 @@
 - [Nhost](https://nhost.io/) - Open source backend with a GraphQL API over PostgreSQL, plus auth, storage and functions.
 - [Grafbase](https://grafbase.com) - Instant GraphQL APIs for any data source.
 - [Graphweaver](https://graphweaver.com/) - Turn multiple datasources into a single GraphQL API.
+- [Apito](https://apito.io/) - Open-source backend that generates GraphQL and REST APIs from a schema, with auth and file storage.
 
 ### API Management, Delivery & Observability
 
@@ -784,7 +785,6 @@
 ### CMS
 
 - [DatoCMS](https://www.datocms.com/) - Headless content management system with a CDN-backed GraphQL Content Delivery API.
-- [Apito](https://apito.io/) - Cloud-based headless CMS with GraphQL APIs, a CDN, webhooks, collaboration, revisions, and cloud functions.
 - [Hygraph](https://hygraph.com/) - Federated content platform for composing and delivering content through GraphQL APIs.
 - [Cosmic](https://www.cosmicjs.com/) - GraphQL-powered Headless CMS and API toolkit.
 
