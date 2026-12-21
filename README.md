@@ -314,6 +314,7 @@
 - [turms](https://github.com/jhnnsrs/turms) - Pythonic GraphQL code generator built around graphql-core and Pydantic.
 - [rath](https://github.com/jhnnsrs/rath) - Apollo-like GraphQL client with asynchronous and synchronous interfaces.
 - [sgqlc](https://github.com/profusion/sgqlc) - Simple GraphQL Client makes working with GraphQL API responses easier in Python.
+- [graphql-authz](https://github.com/Checho3388/graphql-authz) - Field-level authorization middleware for graphql-core powered by Casbin (RBAC, ABAC).
 
 <a name="py-example" />
 
