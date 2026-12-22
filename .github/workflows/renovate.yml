@@ -43,10 +43,10 @@ jobs:
         with:
           persist-credentials: false
       - name: Run Renovate
-        uses: renovatebot/github-action@1c0cf989c02653fba0efe7ca5772338860ca71dc # v46.3.12
+        uses: renovatebot/github-action@6207c0d561960041bfbfef7521f6603c895b286a # v48.0.4
         with:
           configurationFile: .github/renovate-config.js
-          renovate-version: 44.205.1
+          renovate-version: 45.47.1
           # A PAT lets Renovate-created pull requests trigger CI automatically.
           token: ${{ secrets.RENOVATE_TOKEN || github.token }}
         env:
