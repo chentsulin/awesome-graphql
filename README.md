@@ -771,7 +771,8 @@
 - [Moesif API Analytics](https://www.moesif.com/features/graphql-analytics) - GraphQL analytics and monitoring service for identifying functional and performance issues.
 - [Stellate](https://stellate.co/) - GraphQL edge platform for caching, observability, and API security, formerly known as GraphCDN.
 - [GraphPilot](https://graphpilot.io/) - Managed GraphQL edge cache on Fastly's network that derives caching and invalidation from the schema and purges cached responses when a mutation returns a changed object.
-
+- [Hive](https://graphql-hive.com) - Open-source GraphQL federation platform: schema registry, analytics, metrics, router and gateway for GraphQL federation and other GraphQL APIs.
+  
 ### Data APIs & Gateways
 
 - [Stargate](https://stargate.io/docs/latest/quickstart/qs-graphql-cql-first.html) - Open-source data gateway that generates GraphQL APIs for Apache Cassandra and DataStax Enterprise tables.
