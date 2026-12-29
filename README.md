@@ -2,6 +2,8 @@
 
 > A query language and runtime for APIs that prioritizes precise data fetching and strongly typed schemas.
 
+Search, filter, and sort this list's GitHub repositories on [Browse Awesome](https://browseawesome.com/lists/awesome-graphql/).
+
 ## Contents
 
 - [Specifications](#specifications)
