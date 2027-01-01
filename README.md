@@ -771,7 +771,7 @@
 - [Moesif API Analytics](https://www.moesif.com/features/graphql-analytics) - GraphQL analytics and monitoring service for identifying functional and performance issues.
 - [Stellate](https://stellate.co/) - GraphQL edge platform for caching, observability, and API security, formerly known as GraphCDN.
 - [GraphPilot](https://graphpilot.io/) - Managed GraphQL edge cache on Fastly's network that derives caching and invalidation from the schema and purges cached responses when a mutation returns a changed object.
-- [LogBrew](https://logbrew.co) - Error tracking, log monitoring, distributed tracing, and product analytics over OpenTelemetry HTTP and MIT-licensed SDKs for Node.js, Go, Rust, Python, and Java, with a generous free tier.
+- [LogBrew](https://logbrew.co) - Error tracking, log monitoring, distributed tracing, and product analytics for GraphQL servers and clients with a generous free tier. Send logs and traces over OTLP/HTTP or use the MIT-licensed SDKs.
 
 ### Data APIs & Gateways
 
